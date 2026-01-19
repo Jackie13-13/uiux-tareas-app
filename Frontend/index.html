@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mis tareas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Mis tareas</h1>
+
+    <button id="openModal">+ Agregar tarea</button>
+
+    <ul id="taskList">
+      <li>Comprar comida</li>
+      <li>Estudiar Java</li>
+    </ul>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <h2>Nueva tarea</h2>
+      <input type="text" id="taskInput" placeholder="Escribe tu tarea">
+      <button id="saveTask">Guardar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
